@@ -1,5 +1,7 @@
 # ORION
 
+> **Update, December 21, 2026.** ORION is now a personal assistant with a Windows app, an Android app, its own character, long-term memory, a planner, a 3D room with holograms, limited autonomy and self-learning. The model runs on the user's own computer. Details: [what has been done since November 6](PROGRESS_2026-12-21.md). The description below refers to the November 6 version.
+
 **ORION is a local-first AI assistant and knowledge engineering system.**
 
 The project combines a personal AI assistant with a structured knowledge acquisition pipeline. Its goal is to move beyond simple LLM conversations toward organized knowledge, evidence tracking, learning plans, source discovery, and document processing.
@@ -115,5 +117,6 @@ The database filename `jarvis.sqlite3` is a historical name retained for compati
 ## Documentation
 
 - [System Architecture](ARCHITECTURE.md)
+- [Progress Report — December 21, 2026](PROGRESS_2026-12-21.md)
 - [Progress Report — November 6, 2026](PROGRESS_2026-11-06.md)
 
